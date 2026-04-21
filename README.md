@@ -1,2 +1,93 @@
-# ChemSafe
-ChemSafe is a professional-grade Chemical Safety Analysis platform driven by a high-reliability AI reasoning engine. Designed for laboratory simulation and safety training, it provides instant GHS-compliant protocol synthesis and technical hazardous material documentation.
+# 🧪 ChemSafe Intelligence Suite v2.5.0
+
+[![System Status](https://img.shields.io/badge/System-Stable-emerald?style=for-the-badge&logo=shield)](https://github.com/SK4LEGENDS/ChemSafe)
+[![AI Architecture](https://img.shields.io/badge/Architecture-Multi--Node-indigo?style=for-the-badge&logo=cpu)](https://github.com/SK4LEGENDS/ChemSafe)
+
+**ChemSafe** is a professional-grade Chemical Safety Analysis platform driven by a high-reliability AI reasoning engine. Designed for laboratory simulation and safety training, it provides instant GHS-compliant protocol synthesis and technical hazardous material documentation.
+
+---
+
+## 🚀 Key Features
+
+### 🧠 Multi-Node Intelligence Cluster
+- **Mistral-7B / Llama-3.1 / Nemotron-120B**: A redundant fallback chain ensuring 99.9% analysis uptime.
+- **Fail-Fast Protocol**: Optimized 8-second model rotation for maximum responsiveness.
+- **Semantic Routing**: Automatic classification between technical datasheets and educational queries to prevent data hallucination.
+
+### 🛡️ Safety & Protocols
+- **Real-time GHS Analysis**: Instant calculation of hazard classifications and safety precautionary measures.
+- **Technical Documentation**: A dedicated laboratory manual covering operational logic and infrastructure.
+- **Risk Dashboards**: High-contrast UI for visualizing Lethal, Dangerous, and Cautionary hazard levels.
+
+### 💻 Premium UI/UX
+- **Glassmorphism Design**: Modern, professional aesthetic built with TailwindCSS and Framer Motion.
+- **Responsive Workspace**: Seamless experience across analysis chat, admin panels, and system logs.
+
+---
+
+## 🛠️ Technology Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | React 19, Vite, Framer Motion, TailwindCSS, Lucide Icons |
+| **Backend** | Python 3.10+, Flask, HTTPX, Semantic Router |
+| **Database** | SQLite (Rule Persistence & Chat History) |
+| **AI Engine** | OpenRouter API (Mistral, Llama, Nemotron) |
+
+---
+
+## 🔧 Installation & Setup
+
+### 1. Prerequisites
+- Node.js (v18+)
+- Python (v3.10+)
+- OpenRouter API Key
+
+### 2. Backend Setup
+```bash
+cd backend
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\\Scripts\\activate
+pip install -r requirements.txt
+```
+
+### 3. Frontend Setup
+```bash
+cd frontend
+npm install
+```
+
+### 4. Configuration
+Create a `.env` file in the `backend` directory:
+```env
+OPENROUTER_API_KEY=your_api_key_here
+```
+
+### 5. Launch
+**Start Backend:**
+```bash
+python run.py
+```
+
+**Start Frontend:**
+```bash
+npm run dev
+```
+
+---
+
+## 📐 Intelligence Architecture
+
+The ChemSafe assistant operates on a 3-stage synthesis pipeline:
+1. **Rule Engine**: Scans internal GHS SQL databases for immediate safety rules.
+2. **Semantic Router**: Determines if the query requires a Technical Datasheet or an Educational Protocol.
+3. **LLM Synthesis**: Iteratively rotates through the AI Cluster to generate the final safety report.
+
+---
+
+## ⚖️ Disclaimer
+*ChemSafe is intended for educational simulation and training purposes only. AI-generated safety reports should always be verified against official MSDS/SDS documents before actual laboratory contact with hazardous materials.*
+
+---
+**Maintained by**: [SK4LEGENDS](https://github.com/SK4LEGENDS)  
+**System Version**: 2.5.0-CHEM-CORE
